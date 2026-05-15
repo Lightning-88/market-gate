@@ -1,0 +1,16 @@
+import { PERMISSIONS } from './permissions'
+import { ROLES, type Role } from './roles'
+
+export const ROLE_PERMISSIONS: Record<Role, string[]> = {
+	[ROLES.USER]: [
+		PERMISSIONS.ANALYZE_STOCK,
+
+		PERMISSIONS.WATCHLIST_CREATE,
+		PERMISSIONS.WATCHLIST_UPDATE,
+		PERMISSIONS.WATCHLIST_DELETE,
+
+		PERMISSIONS.ANALYSIS_SAVE,
+	],
+
+	[ROLES.ADMIN]: Object.values(PERMISSIONS),
+}
